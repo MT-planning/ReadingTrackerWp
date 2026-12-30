@@ -313,7 +313,7 @@ class MTP_RT_Options {
 			'vertical'          => __( 'Vertical', 'mtp-reading-tracker' ),
 			'fontSize'          => __( 'Text size', 'mtp-reading-tracker' ),
 			'lineHeight'        => __( 'Line spacing', 'mtp-reading-tracker' ),
-			'layoutNote'        => __( '* Some sites may not display correctly.', 'mtp-reading-tracker' ),
+			'layoutNote'        => __( '* This may have no effect on some sites.', 'mtp-reading-tracker' ),
 			'font'              => __( 'Font', 'mtp-reading-tracker' ),
 			'fontPlaceholder'   => __( 'e.g. Verdana', 'mtp-reading-tracker' ),
 			'loadFonts'         => __( 'Choose from installed fonts', 'mtp-reading-tracker' ),

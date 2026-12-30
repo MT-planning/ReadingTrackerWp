@@ -6,7 +6,7 @@ msgstr ""
 "Language-Team: Japanese\n"
 "Last-Translator: MT-planning, Ltd.\n"
 "MIME-Version: 1.0\n"
-"PO-Revision-Date: 2026-12-25T07:44:57+00:00\n"
+"PO-Revision-Date: 2026-12-30T04:48:27+00:00\n"
 "POT-Creation-Date: 2026-11-28T09:01:30+00:00\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "Project-Id-Version: MTP Reading Tracker 0.1.0\n"
@@ -337,8 +337,8 @@ msgid "Vertical"
 msgstr "縦書き"
 
 #: includes/class-mtp-rt-options.php:316
-msgid "* Some sites may not display correctly."
-msgstr "※サイトによっては崩れる場合があります。"
+msgid "* This may have no effect on some sites."
+msgstr "※サイトによって変わらない場合があります。"
 
 #: includes/class-mtp-rt-options.php:318
 msgid "e.g. Verdana"

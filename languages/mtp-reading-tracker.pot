@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-25T07:44:57+00:00\n"
-"Project-Id-Version: MTP Reading Tracker – Reading Guide for Dyslexia 0.2.0\n"
+"POT-Creation-Date: 2026-12-30T04:48:27+00:00\n"
+"Project-Id-Version: MTP Reading Tracker – Reading Guide for Dyslexia 0.2.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/mtp-reading-tracker\n"
 "X-Domain: mtp-reading-tracker\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -338,7 +338,7 @@ msgid "Vertical"
 msgstr ""
 
 #: includes/class-mtp-rt-options.php:316
-msgid "* Some sites may not display correctly."
+msgid "* This may have no effect on some sites."
 msgstr ""
 
 #: includes/class-mtp-rt-options.php:318

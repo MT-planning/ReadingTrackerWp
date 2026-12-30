@@ -139,6 +139,21 @@ msgstr "プライバシー"
 
 #. Found in changelog list item.
 #, gp-priority: low
+msgid "Bundles @mt-planning/reading-tracker 0.2.1."
+msgstr "@mt-planning/reading-tracker 0.2.1 を同梱。"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fixed: icons from icon fonts (Material Icons, Font Awesome, Bootstrap Icons and others) no longer turn into text when a visitor changes the font."
+msgstr "修正: フォントを変更したときに、アイコンフォント (Material Icons、Font Awesome、Bootstrap Icons など) のアイコンが文字に化けないようにしました。"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Changed: calmer blue in the guide panel, with outlines on the light blue buttons."
+msgstr "変更: ガイドの設定パネルの青を落ち着いた色にし、淡い青のボタンに輪郭線を付けました。"
+
+#. Found in changelog list item.
+#, gp-priority: low
 msgid "Bundles @mt-planning/reading-tracker 0.2.0."
 msgstr "@mt-planning/reading-tracker 0.2.0 を同梱。"
 

@@ -4,7 +4,7 @@ Tags: accessibility, reading, reading guide, dyslexia, a11y
 Requires at least: 6.3
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.2.0
+Stable tag: 0.2.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -63,6 +63,11 @@ By default, line spacing and font changes apply to the whole page. Set "Content 
 Use the `mtp_rt_enabled` filter (return `false` to disable it on the current request), and the `mtp_rt_library_options` filter to change the options passed to `ReadingTracker.init()`.
 
 == Changelog ==
+
+= 0.2.1 =
+* Bundles @mt-planning/reading-tracker 0.2.1.
+* Fixed: icons from icon fonts (Material Icons, Font Awesome, Bootstrap Icons and others) no longer turn into text when a visitor changes the font.
+* Changed: calmer blue in the guide panel, with outlines on the light blue buttons.
 
 = 0.2.0 =
 * Bundles @mt-planning/reading-tracker 0.2.0.
