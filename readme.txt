@@ -40,7 +40,7 @@ This plugin does not collect personal data, does not use cookies and does not se
 
 = Third-party library =
 
-This plugin bundles [@mt-planning/reading-tracker](https://github.com/MT-planning/reading-tracker) (MIT License, © MT-planning, Ltd.). `assets/js/reading-tracker.js` is its unminified source build; `assets/js/reading-tracker.min.js` is the minified version that is loaded on the front end.
+This plugin bundles [@mt-planning/reading-tracker](https://github.com/MT-planning/reading-tracker.js) (MIT License, © MT-planning, Ltd.). `assets/js/reading-tracker.js` is its unminified source build; `assets/js/reading-tracker.min.js` is the minified version that is loaded on the front end.
 
 == Installation ==
 
@@ -61,6 +61,15 @@ By default, line spacing and font changes apply to the whole page. Set "Content 
 = Can I control where the guide appears from code? =
 
 Use the `mtp_rt_enabled` filter (return `false` to disable it on the current request), and the `mtp_rt_library_options` filter to change the options passed to `ReadingTracker.init()`.
+
+== Screenshots ==
+
+1. The reading guide on a post, with the default "Filter (green)" theme.
+2. The "Mask (yellow)" theme hides everything except the lines being read.
+3. Visitors can change the theme, thickness, text size and more from the guide panel.
+4. Line-by-line mode (beta): move one line at a time with the arrow keys or the on-screen buttons.
+5. Settings screen: choose where the guide appears and which features are available.
+6. Settings screen: choose the theme and other values visitors see first.
 
 == Changelog ==
 

@@ -58,8 +58,8 @@ msgid "Install the plugin from Plugins &gt; Add New, or upload the <code>mtp-rea
 msgstr "「プラグイン &gt; 新規プラグインを追加」からインストールするか、<code>mtp-reading-tracker</code> フォルダーを <code>/wp-content/plugins/</code> にアップロードします。"
 
 #. Found in description paragraph.
-msgid "This plugin bundles <a href=\"https://github.com/MT-planning/reading-tracker\">@mt-planning/reading-tracker</a> (MIT License, © MT-planning, Ltd.). <code>assets/js/reading-tracker.js</code> is its unminified source build; <code>assets/js/reading-tracker.min.js</code> is the minified version that is loaded on the front end."
-msgstr "このプラグインには <a href=\"https://github.com/MT-planning/reading-tracker\">@mt-planning/reading-tracker</a> (MIT ライセンス、© MT-planning, Ltd.) を同梱しています。<code>assets/js/reading-tracker.js</code> は圧縮していないソースのビルド、<code>assets/js/reading-tracker.min.js</code> はフロントエンドで読み込む圧縮版です。"
+msgid "This plugin bundles <a href=\"https://github.com/MT-planning/reading-tracker.js\">@mt-planning/reading-tracker</a> (MIT License, © MT-planning, Ltd.). <code>assets/js/reading-tracker.js</code> is its unminified source build; <code>assets/js/reading-tracker.min.js</code> is the minified version that is loaded on the front end."
+msgstr "このプラグインには <a href=\"https://github.com/MT-planning/reading-tracker.js\">@mt-planning/reading-tracker</a> (MIT ライセンス、© MT-planning, Ltd.) を同梱しています。<code>assets/js/reading-tracker.js</code> は圧縮していないソースのビルド、<code>assets/js/reading-tracker.min.js</code> はフロントエンドで読み込む圧縮版です。"
 
 #. Found in description paragraph.
 msgid "This plugin does not collect personal data, does not use cookies and does not send anything to external servers. Visitors' own guide settings are stored only in their browser (localStorage and sessionStorage)."
@@ -136,6 +136,30 @@ msgstr "サードパーティのライブラリ"
 #. Found in description header.
 msgid "Privacy"
 msgstr "プライバシー"
+
+#. Screenshot description.
+msgid "The reading guide on a post, with the default \"Filter (green)\" theme."
+msgstr "投稿に読字ガイドを表示した画面 (初期設定の「フィルター (緑)」)"
+
+#. Screenshot description.
+msgid "The \"Mask (yellow)\" theme hides everything except the lines being read."
+msgstr "「マスク (黄)」は、読んでいる行以外を隠します"
+
+#. Screenshot description.
+msgid "Visitors can change the theme, thickness, text size and more from the guide panel."
+msgstr "訪問者は設定パネルで、テーマ・ガイドの太さ・文字サイズなどを変更できます"
+
+#. Screenshot description.
+msgid "Line-by-line mode (beta): move one line at a time with the arrow keys or the on-screen buttons."
+msgstr "1行モード (ベータ): 矢印キーや画面のボタンで1行ずつ送ります"
+
+#. Screenshot description.
+msgid "Settings screen: choose where the guide appears and which features are available."
+msgstr "管理画面の設定: ガイドを表示する場所と、使える機能を選びます"
+
+#. Screenshot description.
+msgid "Settings screen: choose the theme and other values visitors see first."
+msgstr "管理画面の設定: 訪問者が最初に見るテーマなどの初期値を選びます"
 
 #. Found in changelog list item.
 #, gp-priority: low
