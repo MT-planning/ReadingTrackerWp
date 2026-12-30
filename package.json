@@ -8,10 +8,10 @@
   "homepage": "https://reading-tracker.app/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/MT-planning/reading-tracker-wp.git"
+    "url": "git+https://github.com/MT-planning/ReadingTrackerWp.git"
   },
   "bugs": {
-    "url": "https://github.com/MT-planning/reading-tracker-wp/issues"
+    "url": "https://github.com/MT-planning/ReadingTrackerWp/issues"
   },
   "scripts": {
     "copy-lib": "node scripts/copy-lib.mjs",
